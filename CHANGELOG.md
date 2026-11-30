@@ -1,3 +1,15 @@
+# GridVault+ Changelog
+
+## 2026-11-30 - Public changelog reconciliation
+
+- Reconcile the v0.7.0 cleanup-capture bridge, earlier non-blocking backup/audit and restore history, and the October player/server-owner handbook and Bifrost connection guides.
+
+- The bridge remains optional and backup/recovery remains GridVault-owned. This is a documentation update, not a new backup format, restore operation, package or live-server verification.
+
+Public history cutoff: [`e0d3ca067a74`](https://github.com/troainc/TROA-Gridvault/commit/e0d3ca067a7477557614302e651e2941104150ec). See the [complete public commit index](CHANGELOG-COMMITS.md) for dates, subjects and links.
+
+Documentation-only reconciliation. Existing version numbers, release assets and installation state are unchanged.
+
 ## 2026-10-09 — Bifrost Plugin Panel operator guide
 
 - Adds connection steps in the README and a detailed operator guide for opening this plugin’s workspace, permissions, settings, commands, and troubleshooting.
@@ -188,4 +200,3 @@
 - No source, package, or release version changed.
 - Added a public roadmap for package verification, restore preflight, recovery validation, and vault scale visibility.
 - Added the roadmap at the repository root and linked the README to it for consistent discovery.
-
